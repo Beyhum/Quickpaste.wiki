@@ -28,6 +28,12 @@ However, you can run Quickpaste as an executable without installing the .NET Run
 - Webpack
 - Bootstrap 3.3.7
 
+## How to Use
+- You have 1 User Account per Quickpaste server 
+- A User can create Pastes or Upload Links (used to create a Paste without being authenticated)
+- To request a paste from someone, create an Upload Link and send them its URL. The URL will allow anyone to create 1 Paste
+- You can also enter the Upload Link's QuickLink field as a code in the Welcome page to create a Paste 
+
 ## Examples
 
 <img width="300" alt="Create Paste" title="Create Paste" src="https://gist.github.com/Beyhum/5c7a0a32be8feda2c86239593944c51e/raw/e86a2498241d907094c4e945c545193c0e515ec4/create-paste.gif">
