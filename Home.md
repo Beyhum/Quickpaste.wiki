@@ -1,5 +1,3 @@
-# Quickpaste
-
 Quickpaste lets you host your own pastebin to quickly send or request files/text from others just by sending a link.  
 You can host Quickpaste on Windows, Linux and macOS.
 
@@ -23,6 +21,12 @@ However, you can run Quickpaste as an executable without installing the .NET Run
 - Customize links or have them automatically generated
 - Save files in local database or using cloud storage
 
+## Technologies Used
+- ASP.NET Core 2
+- Angular 4
+- SQLite
+- Webpack
+- Bootstrap 3.3.7
 
 ## Examples
 
